@@ -1,0 +1,17 @@
+# Environments
+venv_phobert/
+venv/
+.venv/
+env/
+ENV/
+
+# Large files
+*.dll
+*.so
+*.dylib
+*.pyd
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
